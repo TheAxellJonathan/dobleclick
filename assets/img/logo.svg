@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logotipo DobleClick.exe">
+  <rect width="64" height="64" rx="14" fill="#1B2B38"/>
+  <path d="M16 12 L16 44 L24 37 L30 50 L36 47 L30 34 L41 34 Z" fill="#ffffff"/>
+  <path d="M28 20 L28 52 L36 45 L42 58 L48 55 L42 42 L53 42 Z" fill="#B6A17B" opacity="0.95"/>
+</svg>

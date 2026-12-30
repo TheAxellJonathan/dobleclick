@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<categorias>
+  <categoria nombre="Ciberseguridad" activa="true">
+    <descripcion>Protección de sistemas y datos</descripcion>
+    <categoria nombre="Auditoría de seguridad web">
+      <descripcion>Revisión de vulnerabilidades en sitios propios y autorizados</descripcion>
+    </categoria>
+    <categoria nombre="Capacitación en buenas prácticas"/>
+  </categoria>
+  <categoria nombre="Datos y análisis">
+    <categoria nombre="Tableros e informes"/>
+    <categoria nombre="Limpieza de datos"/>
+  </categoria>
+</categorias>

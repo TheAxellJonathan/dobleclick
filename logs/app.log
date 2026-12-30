@@ -1,0 +1,54 @@
+[2026-12-01T14:32:36-06:00] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) en C:\AppServ\www\dobleclick\includes\db.php:26
+[2026-12-01T14:32:53-06:00] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) en C:\AppServ\www\dobleclick\includes\db.php:26
+[2026-12-01T14:32:53-06:00] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) en C:\AppServ\www\dobleclick\includes\db.php:26
+[2026-12-01T14:32:54-06:00] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) en C:\AppServ\www\dobleclick\includes\db.php:26
+[2026-12-01T14:36:47-06:00] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) en C:\AppServ\www\dobleclick\includes\db.php:26
+[2026-12-01T16:25:05-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:25:53-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:25:54-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:25:55-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:25:57-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:26:00-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:26:23-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.mensajes_contrato' doesn't exist en C:\AppServ\www\dobleclick\includes\negocio.php:227
+[2026-12-01T16:29:30-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:30:23-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:30:23-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:30:24-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:30:26-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:30:37-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:32:01-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:32:53-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.mensajes_contrato' doesn't exist en C:\AppServ\www\dobleclick\includes\negocio.php:227
+[2026-12-01T16:33:00-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:33:02-06:00] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dobleclick_qa_20261201.notificaciones' doesn't exist en C:\AppServ\www\dobleclick\includes\funciones.php:128
+[2026-12-01T16:33:13-06:00] PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''Mi laptop está lenta y se calienta' at line 4 en Standard input code:15
+[2026-12-01T16:33:38-06:00] PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''Mi laptop está lenta y se calienta' at line 4 en Standard input code:15
+[2026-12-06T19:51:32-06:00] ParseError: syntax error, unexpected 'string' (T_STRING), expecting function (T_FUNCTION) or const (T_CONST) en C:\AppServ\www\dobleclick\includes\pdf.php:24
+[2026-12-06T19:51:42-06:00] ParseError: syntax error, unexpected 'string' (T_STRING), expecting function (T_FUNCTION) or const (T_CONST) en C:\AppServ\www\dobleclick\includes\pdf.php:24
+[2026-12-06T19:51:42-06:00] ParseError: syntax error, unexpected 'string' (T_STRING), expecting function (T_FUNCTION) or const (T_CONST) en C:\AppServ\www\dobleclick\includes\pdf.php:24
+[2026-12-06T19:51:42-06:00] ParseError: syntax error, unexpected 'string' (T_STRING), expecting function (T_FUNCTION) or const (T_CONST) en C:\AppServ\www\dobleclick\includes\pdf.php:24
+[2026-12-10T15:50:08-06:00] RuntimeException: Cotización no encontrada. en C:\AppServ\www\dobleclick\includes\pdf.php:200
+[2026-12-10T15:50:38-06:00] RuntimeException: Cotización no encontrada. en C:\AppServ\www\dobleclick\includes\pdf.php:200
+[2026-12-10T15:56:26-06:00] ErrorNegocio: La solicitud ya no admite cotizaciones. en C:\AppServ\www\dobleclick\includes\negocio.php:166
+[2026-12-15T15:21:52-06:00] RuntimeException: Cotización no encontrada. en C:\AppServ\www\dobleclick\includes\pdf.php:200
+[2026-12-28T23:14:15-06:00] ErrorNegocio: La solicitud ya no admite cotizaciones. en C:\AppServ\www\dobleclick\includes\negocio.php:166
+[2026-12-28T23:15:47-06:00] RuntimeException: Cancelación no encontrada. en C:\AppServ\www\dobleclick\includes\pdf.php:470
+[2026-12-28T23:15:51-06:00] RuntimeException: Inconformidad no encontrada. en C:\AppServ\www\dobleclick\includes\pdf.php:505
+[2026-12-28T23:18:24-06:00] RuntimeException: Cancelación no encontrada. en C:\AppServ\www\dobleclick\includes\pdf.php:470
+[2026-12-28T23:18:25-06:00] RuntimeException: Inconformidad no encontrada. en C:\AppServ\www\dobleclick\includes\pdf.php:505
+[2026-12-28T23:19:32-06:00] RuntimeException: Pago no encontrado. en C:\AppServ\www\dobleclick\includes\pdf.php:418
+[2026-12-29T19:07:06-06:00] [PayPal] Respuesta no JSON (406) en POST /v2/checkout/orders: <html>
+<head><title>406 Not Acceptable</title></head>
+<body>
+<center><h1>406 Not Acceptable</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+[2026-12-29T19:07:22-06:00] [PayPal] Respuesta no JSON (406) en POST /v2/checkout/orders: <html>
+<head><title>406 Not Acceptable</title></head>
+<body>
+<center><h1>406 Not Acceptable</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
